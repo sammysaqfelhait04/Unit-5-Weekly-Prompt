@@ -1,0 +1,7 @@
+What is the difference between dictionaries and lists?
+
+A dictionary and a list are both used to store data in Python, but they work in different ways. A list stores items in order. Each item has a position called an index. The index always starts from 0. Lists are good when you only need the order of items.
+
+A dictionary stores data using keys and values. Instead of using numbers like a list, you use a key to find a value. A dictionary can stores persons name as the key and their age as the value. Dictionaries are useful when you want to label your data and find it quickly when you are looking for it.
+
+lists use numbers to access data, and dictionaries use keys. Lists are best for ordered data, and dictionaries are best for labeled information. When you know the difference between lists and dictionaries helps programmers choose the right structure and write cleaner, easier-to-read code.
